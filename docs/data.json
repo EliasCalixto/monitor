@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:26:40.148717+00:00",
+  "generated_at": "2026-11-28T23:49:11.915717+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -24,7 +24,7 @@
           "_created": "2026-04-29T15:34:00.000Z",
           "_edited": "2026-04-29T18:40:00.000Z",
           "SumGastosPapa": null,
-          "Tot. Expenses": 367571.7200000009,
+          "Tot. Expenses": 367311.7200000009,
           "Total Papa": 0,
           "Tot. Savings": 10000,
           "SumIngresosPapa": null,
@@ -110,10 +110,10 @@
             "350e6c72-cc72-81f3-bc80-fcafc914a44d"
           ],
           "Total Ingresos Papa": [],
-          "Cash": 229.4199999997,
+          "Cash": 489.4199999997,
           "Tot. Income": 367801.1400000006,
           "Total Gastos Papa": [],
-          "Cash Total": 229.4199999997,
+          "Cash Total": 489.4199999997,
           "Name": "Resumen"
         }
       ]
@@ -2047,6 +2047,176 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "426e6c72-cc72-8113-8635-cdda0303d4df",
+          "_url": "https://app.notion.com/p/controlador-midi-reclasificado-a-Music-426e6c72cc7281138635cdda0303d4df",
+          "_created": "2026-11-28T20:00:00.000Z",
+          "_edited": "2026-11-28T20:00:00.000Z",
+          "Category": "Setup",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": -500,
+          "Name": "controlador midi (reclasificado a Music)"
+        },
+        {
+          "_id": "426e6c72-cc72-815a-b379-f4bc1779ba2c",
+          "_url": "https://app.notion.com/p/controlador-midi-426e6c72cc72815ab379f4bc1779ba2c",
+          "_created": "2026-11-28T20:00:00.000Z",
+          "_edited": "2026-11-28T20:00:00.000Z",
+          "Category": "Music",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 500,
+          "Name": "controlador midi"
+        },
+        {
+          "_id": "426e6c72-cc72-8180-a0c4-d7787b5c6edc",
+          "_url": "https://app.notion.com/p/guitarra-reclasificado-a-Music-426e6c72cc728180a0c4d7787b5c6edc",
+          "_created": "2026-11-28T20:00:00.000Z",
+          "_edited": "2026-11-28T20:00:00.000Z",
+          "Category": "Setup",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": -900,
+          "Name": "guitarra (reclasificado a Music)"
+        },
+        {
+          "_id": "426e6c72-cc72-81b6-979e-e9e8d57199ad",
+          "_url": "https://app.notion.com/p/guitarra-426e6c72cc7281b6979ee9e8d57199ad",
+          "_created": "2026-11-28T20:00:00.000Z",
+          "_edited": "2026-11-28T20:00:00.000Z",
+          "Category": "Music",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 900,
+          "Name": "guitarra"
+        },
+        {
+          "_id": "426e6c72-cc72-81c5-9027-c038f3fee7ce",
+          "_url": "https://app.notion.com/p/fotos-de-graduacion-426e6c72cc7281c59027c038f3fee7ce",
+          "_created": "2026-11-28T19:43:00.000Z",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Studies",
+          "Date Created": {
+            "start": "2026-11-28",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 80,
+          "Name": "fotos de graduacion"
+        },
+        {
+          "_id": "426e6c72-cc72-816b-a570-fae355bf3fa3",
+          "_url": "https://app.notion.com/p/video-y-toga-de-graduacion-426e6c72cc72816ba570fae355bf3fa3",
+          "_created": "2026-11-28T19:30:00.000Z",
+          "_edited": "2026-11-28T19:31:00.000Z",
+          "Category": "Studies",
+          "Date Created": {
+            "start": "2026-11-28",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 160,
+          "Name": "video y toga de graduacion"
+        },
+        {
+          "_id": "426e6c72-cc72-813d-8ca4-e2478af2ec20",
+          "_url": "https://app.notion.com/p/apoyo-a-la-familia-426e6c72cc72813d8ca4e2478af2ec20",
+          "_created": "2026-11-28T18:35:00.000Z",
+          "_edited": "2026-11-28T18:36:00.000Z",
+          "Category": "Giving",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 3500,
+          "Name": "apoyo a la familia"
+        },
+        {
+          "_id": "426e6c72-cc72-817a-ab38-c6d82258d4bd",
+          "_url": "https://app.notion.com/p/apoyo-a-la-familia-426e6c72cc72817aab38c6d82258d4bd",
+          "_created": "2026-11-28T18:35:00.000Z",
+          "_edited": "2026-11-28T18:36:00.000Z",
+          "Category": "Giving",
+          "Date Created": {
+            "start": "2024-01-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 3500,
+          "Name": "apoyo a la familia"
+        },
+        {
+          "_id": "426e6c72-cc72-81b7-b5b1-cafd5b7a5eb5",
+          "_url": "https://app.notion.com/p/apoyo-a-la-familia-reclasificado-a-Giving-426e6c72cc7281b7b5b1cafd5b7a5eb5",
+          "_created": "2026-11-28T18:35:00.000Z",
+          "_edited": "2026-11-28T18:36:00.000Z",
+          "Category": "Losses",
+          "Date Created": {
+            "start": "2023-07-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": -3500,
+          "Name": "apoyo a la familia (reclasificado a Giving)"
+        },
+        {
+          "_id": "426e6c72-cc72-81fe-9383-d2af0f154968",
+          "_url": "https://app.notion.com/p/apoyo-a-la-familia-reclasificado-a-Giving-426e6c72cc7281fe9383d2af0f154968",
+          "_created": "2026-11-28T18:35:00.000Z",
+          "_edited": "2026-11-28T18:36:00.000Z",
+          "Category": "Losses",
+          "Date Created": {
+            "start": "2024-01-01",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": -3500,
+          "Name": "apoyo a la familia (reclasificado a Giving)"
+        },
         {
           "_id": "426e6c72-cc72-8103-a02e-fc68f293da07",
           "_url": "https://app.notion.com/p/Integration-426e6c72cc728103a02efc68f293da07",
@@ -11775,7 +11945,7 @@
           "_id": "423e6c72-cc72-8129-b6e5-ed4060690b6e",
           "_url": "https://app.notion.com/p/pago-a-banco-423e6c72cc728129b6e5ed4060690b6e",
           "_created": "2026-11-25T23:21:00.000Z",
-          "_edited": "2026-11-25T23:21:00.000Z",
+          "_edited": "2026-11-28T20:02:00.000Z",
           "Category": "Losses",
           "Date Created": {
             "start": "2026-11-25",
@@ -11785,7 +11955,7 @@
           "Resumen": [
             "351e6c72-cc72-801e-9a2f-e8105330a3da"
           ],
-          "Price": 1456.76,
+          "Price": 956.76,
           "Name": "pago a banco"
         },
         {
@@ -11875,9 +12045,9 @@
         },
         {
           "_id": "423e6c72-cc72-8118-81fa-dee06229e131",
-          "_url": "https://app.notion.com/p/ahorro-423e6c72cc72811881fadee06229e131",
+          "_url": "https://app.notion.com/p/perdida-en-binance-423e6c72cc72811881fadee06229e131",
           "_created": "2026-11-25T23:14:00.000Z",
-          "_edited": "2026-11-28T16:44:00.000Z",
+          "_edited": "2026-11-28T18:34:00.000Z",
           "Category": "Losses",
           "Date Created": {
             "start": "2026-11-25",
@@ -11888,7 +12058,7 @@
             "351e6c72-cc72-801e-9a2f-e8105330a3da"
           ],
           "Price": 4000,
-          "Name": "ahorro"
+          "Name": "perdida en binance"
         },
         {
           "_id": "423e6c72-cc72-8139-b186-e249a58a8d51",
@@ -13016,8 +13186,8 @@
           "_id": "416e6c72-cc72-8107-a86d-e00751cc2e5a",
           "_url": "https://app.notion.com/p/netflix-416e6c72cc728107a86de00751cc2e5a",
           "_created": "2026-11-12T02:23:00.000Z",
-          "_edited": "2026-11-28T16:48:00.000Z",
-          "Category": "Fixed",
+          "_edited": "2026-11-28T18:37:00.000Z",
+          "Category": "Fun",
           "Date Created": {
             "start": "2026-11-11",
             "end": null
@@ -15906,8 +16076,8 @@
           "_id": "3d8e6c72-cc72-81ed-a106-de6712e4fec9",
           "_url": "https://app.notion.com/p/pedal-polytune-saldo-pendiente-3d8e6c72cc7281eda106de6712e4fec9",
           "_created": "2026-09-11T21:13:00.000Z",
-          "_edited": "2026-09-11T21:13:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-08-17",
             "end": null
@@ -16416,8 +16586,8 @@
           "_id": "3cde6c72-cc72-816c-b66b-edace13c84a0",
           "_url": "https://app.notion.com/p/pedal-polytune-pago-parcial-3cde6c72cc72816cb66bedace13c84a0",
           "_created": "2026-08-31T06:35:00.000Z",
-          "_edited": "2026-08-31T06:35:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-08-17",
             "end": null
@@ -24457,8 +24627,8 @@
           "_id": "37ae6c72-cc72-8081-adf7-f27c95e6bce8",
           "_url": "https://app.notion.com/p/Pedal-Phaser-37ae6c72cc728081adf7f27c95e6bce8",
           "_created": "2026-06-09T19:36:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-06-09",
             "end": null
@@ -25411,8 +25581,8 @@
           "_id": "36fe6c72-cc72-80b1-86ca-c7edfb5e384d",
           "_url": "https://app.notion.com/p/netflix-36fe6c72cc7280b186cac7edfb5e384d",
           "_created": "2026-05-29T13:27:00.000Z",
-          "_edited": "2026-11-28T16:48:00.000Z",
-          "Category": "Fixed",
+          "_edited": "2026-11-28T18:37:00.000Z",
+          "Category": "Fun",
           "Date Created": {
             "start": "2026-05-29",
             "end": null
@@ -26414,8 +26584,8 @@
           "_id": "35ae6c72-cc72-808a-98d6-c7d192159c4d",
           "_url": "https://app.notion.com/p/Pago-guitarra-y-pedals-35ae6c72cc72808a98d6c7d192159c4d",
           "_created": "2026-05-08T22:04:00.000Z",
-          "_edited": "2026-05-08T22:06:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-05-08",
             "end": null
@@ -26431,8 +26601,8 @@
           "_id": "35ae6c72-cc72-800d-928c-daa08b8c6311",
           "_url": "https://app.notion.com/p/Pago-guitarra-y-pedals-35ae6c72cc72800d928cdaa08b8c6311",
           "_created": "2026-05-08T22:03:00.000Z",
-          "_edited": "2026-05-08T22:04:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-05-08",
             "end": null
@@ -26635,8 +26805,8 @@
           "_id": "358e6c72-cc72-80ec-9110-fcf0e133ac7e",
           "_url": "https://app.notion.com/p/adelanto-guitarra-otra-vez-358e6c72cc7280ec9110fcf0e133ac7e",
           "_created": "2026-05-06T00:52:00.000Z",
-          "_edited": "2026-05-06T00:53:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-05-05",
             "end": null
@@ -26737,8 +26907,8 @@
           "_id": "358e6c72-cc72-8003-a945-cb97ea06c913",
           "_url": "https://app.notion.com/p/adelanto-guitarra-358e6c72cc728003a945cb97ea06c913",
           "_created": "2026-05-06T00:42:00.000Z",
-          "_edited": "2026-05-06T00:42:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-05-05",
             "end": null
@@ -26856,8 +27026,8 @@
           "_id": "358e6c72-cc72-80e6-bbf2-f1b0848ad7e8",
           "_url": "https://app.notion.com/p/adelanto-guitarra-358e6c72cc7280e6bbf2f1b0848ad7e8",
           "_created": "2026-05-06T00:28:00.000Z",
-          "_edited": "2026-05-06T00:28:00.000Z",
-          "Category": "Setup",
+          "_edited": "2026-11-28T19:43:00.000Z",
+          "Category": "Music",
           "Date Created": {
             "start": "2026-05-05",
             "end": null
@@ -27162,8 +27332,8 @@
           "_id": "354e6c72-cc72-804f-99e0-f51f7837d909",
           "_url": "https://app.notion.com/p/Netflix-354e6c72cc72804f99e0f51f7837d909",
           "_created": "2026-05-02T16:07:00.000Z",
-          "_edited": "2026-11-28T16:48:00.000Z",
-          "Category": "Fixed",
+          "_edited": "2026-11-28T18:37:00.000Z",
+          "Category": "Fun",
           "Date Created": {
             "start": "2026-05-02",
             "end": null
@@ -32416,7 +32586,7 @@
           "_id": "3bfe6c72-cc72-81ae-83a9-c2ab4383626d",
           "_url": "https://app.notion.com/p/pedal-polytune-saldo-pendiente-3bfe6c72cc7281ae83a9c2ab4383626d",
           "_created": "2026-08-17T17:53:00.000Z",
-          "_edited": "2026-09-11T21:13:00.000Z",
+          "_edited": "2026-11-28T19:43:00.000Z",
           "Date Created": {
             "start": "2026-08-17",
             "end": null
@@ -32428,7 +32598,7 @@
           },
           "Status": "Payed",
           "Name": "pedal polytune (saldo pendiente)",
-          "Category": "Setup"
+          "Category": "Music"
         },
         {
           "_id": "3bce6c72-cc72-81b7-abcb-e5549c7ac420",
