@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:49:11.915717+00:00",
+  "generated_at": "2026-11-29T04:00:14.548420+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -33378,7 +33378,7 @@
           "_id": "39ae6c72-cc72-8078-90f1-dfd712e9d534",
           "_url": "https://app.notion.com/p/Papitas-39ae6c72cc72807890f1dfd712e9d534",
           "_created": "2026-07-11T00:11:00.000Z",
-          "_edited": "2026-07-14T13:52:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-10",
             "end": null
@@ -33390,13 +33390,13 @@
           },
           "Status": "Payed",
           "Name": "Papitas",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "398e6c72-cc72-80ee-b2a5-ffd67d8bba58",
           "_url": "https://app.notion.com/p/almuerzo-provoca-398e6c72cc7280eeb2a5ffd67d8bba58",
           "_created": "2026-07-09T18:21:00.000Z",
-          "_edited": "2026-07-14T13:54:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-09",
             "end": null
@@ -33408,13 +33408,13 @@
           },
           "Status": "Payed",
           "Name": "almuerzo provoca",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "398e6c72-cc72-8014-8963-eb45739ff073",
           "_url": "https://app.notion.com/p/papitas-398e6c72cc7280148963eb45739ff073",
           "_created": "2026-07-09T14:31:00.000Z",
-          "_edited": "2026-07-14T13:54:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-09",
             "end": null
@@ -33426,13 +33426,13 @@
           },
           "Status": "Payed",
           "Name": "papitas",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "397e6c72-cc72-8112-8eee-e93330e47244",
           "_url": "https://app.notion.com/p/Helados-397e6c72cc7281128eeee93330e47244",
           "_created": "2026-07-08T20:26:00.000Z",
-          "_edited": "2026-07-14T13:53:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-08",
             "end": null
@@ -33444,13 +33444,13 @@
           },
           "Status": "Payed",
           "Name": "Helados",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "396e6c72-cc72-80bc-a0d8-e3cbca96a90c",
           "_url": "https://app.notion.com/p/Almuerzo-provoca-396e6c72cc7280bca0d8e3cbca96a90c",
           "_created": "2026-07-07T17:06:00.000Z",
-          "_edited": "2026-07-14T13:53:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-07",
             "end": null
@@ -33462,7 +33462,7 @@
           },
           "Status": "Payed",
           "Name": "Almuerzo provoca",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "393e6c72-cc72-80d2-b9b2-f5ffa09490b4",
@@ -33486,7 +33486,7 @@
           "_id": "392e6c72-cc72-809e-a6a1-dd5a095cdd44",
           "_url": "https://app.notion.com/p/almuerzo-provoca-392e6c72cc72809ea6a1dd5a095cdd44",
           "_created": "2026-07-03T17:40:00.000Z",
-          "_edited": "2026-07-14T13:53:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-03",
             "end": null
@@ -33498,13 +33498,13 @@
           },
           "Status": "Payed",
           "Name": "almuerzo provoca",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "392e6c72-cc72-8172-b8ba-fe2c4ae47341",
           "_url": "https://app.notion.com/p/Papitas-Inka-Chips-392e6c72cc728172b8bafe2c4ae47341",
           "_created": "2026-07-03T14:33:00.000Z",
-          "_edited": "2026-07-14T13:53:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-03",
             "end": null
@@ -33516,13 +33516,13 @@
           },
           "Status": "Payed",
           "Name": "Papitas Inka Chips",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "390e6c72-cc72-8095-9ead-dd712290c158",
           "_url": "https://app.notion.com/p/mad-burguer-390e6c72cc7280959eaddd712290c158",
           "_created": "2026-07-01T18:41:00.000Z",
-          "_edited": "2026-07-15T14:28:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-07-01",
             "end": null
@@ -33534,13 +33534,13 @@
           },
           "Status": "Payed",
           "Name": "mad burguer",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "38ee6c72-cc72-80e4-bf51-d56a21943281",
           "_url": "https://app.notion.com/p/Heladito-38ee6c72cc7280e4bf51d56a21943281",
           "_created": "2026-06-29T02:08:00.000Z",
-          "_edited": "2026-07-15T14:28:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-28",
             "end": null
@@ -33552,7 +33552,7 @@
           },
           "Status": "Payed",
           "Name": "Heladito",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "38ee6c72-cc72-8160-8026-d799d1d4f551",
@@ -33648,7 +33648,7 @@
           "_id": "38ae6c72-cc72-809b-b4e1-c380a9e73bed",
           "_url": "https://app.notion.com/p/almuerzo-provoca-38ae6c72cc72809bb4e1c380a9e73bed",
           "_created": "2026-06-25T18:08:00.000Z",
-          "_edited": "2026-07-14T13:51:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-25",
             "end": null
@@ -33660,13 +33660,13 @@
           },
           "Status": "Payed",
           "Name": "almuerzo provoca",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "389e6c72-cc72-80f2-85c2-ea64600baf57",
           "_url": "https://app.notion.com/p/sopita-389e6c72cc7280f285c2ea64600baf57",
           "_created": "2026-06-24T12:43:00.000Z",
-          "_edited": "2026-07-14T13:51:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-24",
             "end": null
@@ -33678,13 +33678,13 @@
           },
           "Status": "Payed",
           "Name": "sopita",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "388e6c72-cc72-805d-b942-d22864bad275",
           "_url": "https://app.notion.com/p/Menu-provoca-388e6c72cc72805db942d22864bad275",
           "_created": "2026-06-23T17:16:00.000Z",
-          "_edited": "2026-07-14T13:51:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-23",
             "end": null
@@ -33696,13 +33696,13 @@
           },
           "Status": "Payed",
           "Name": "Menu provoca",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "387e6c72-cc72-803b-b48b-f369fb801a7d",
           "_url": "https://app.notion.com/p/Gaseosas-387e6c72cc72803bb48bf369fb801a7d",
           "_created": "2026-06-22T17:48:00.000Z",
-          "_edited": "2026-07-14T13:51:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-22",
             "end": null
@@ -33714,13 +33714,13 @@
           },
           "Status": "Payed",
           "Name": "Gaseosas",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "385e6c72-cc72-813d-bfac-d04fdb381497",
           "_url": "https://app.notion.com/p/Bembos-385e6c72cc72813dbfacd04fdb381497",
           "_created": "2026-06-20T20:28:00.000Z",
-          "_edited": "2026-07-14T13:49:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-20",
             "end": null
@@ -33732,7 +33732,7 @@
           },
           "Status": "Payed",
           "Name": "Bembos",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "385e6c72-cc72-80ee-a9b8-e07d34024feb",
@@ -33774,7 +33774,7 @@
           "_id": "383e6c72-cc72-8023-9745-ec782eed7585",
           "_url": "https://app.notion.com/p/frutos-secos-papitas-383e6c72cc7280239745ec782eed7585",
           "_created": "2026-06-18T18:13:00.000Z",
-          "_edited": "2026-07-14T13:48:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-18",
             "end": null
@@ -33786,13 +33786,13 @@
           },
           "Status": "Payed",
           "Name": "frutos secos + papitas",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "382e6c72-cc72-8012-a4b2-d0bdda274754",
           "_url": "https://app.notion.com/p/lomo-saltado-382e6c72cc728012a4b2d0bdda274754",
           "_created": "2026-06-17T18:55:00.000Z",
-          "_edited": "2026-07-14T13:48:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-17",
             "end": null
@@ -33804,7 +33804,7 @@
           },
           "Status": "Payed",
           "Name": "lomo saltado",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "380e6c72-cc72-8009-944a-deb10767b90d",
@@ -33864,7 +33864,7 @@
           "_id": "37fe6c72-cc72-808c-9922-db68ba1e966f",
           "_url": "https://app.notion.com/p/Long-horn-celebracion-37fe6c72cc72808c9922db68ba1e966f",
           "_created": "2026-06-14T21:27:00.000Z",
-          "_edited": "2026-07-14T12:46:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-14",
             "end": null
@@ -33876,7 +33876,7 @@
           },
           "Status": "Payed",
           "Name": "Long horn celebracion",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "37ee6c72-cc72-80c7-b161-d7bb4ed868d8",
@@ -33900,7 +33900,7 @@
           "_id": "37ce6c72-cc72-812b-9143-ea508fdd61fd",
           "_url": "https://app.notion.com/p/Helado-37ce6c72cc72812b9143ea508fdd61fd",
           "_created": "2026-06-11T18:21:00.000Z",
-          "_edited": "2026-07-14T12:45:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-11",
             "end": null
@@ -33912,13 +33912,13 @@
           },
           "Status": "Payed",
           "Name": "Helado",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "37ce6c72-cc72-814d-9faf-feebe3ba2782",
           "_url": "https://app.notion.com/p/Doritos-37ce6c72cc72814d9faffeebe3ba2782",
           "_created": "2026-06-11T14:11:00.000Z",
-          "_edited": "2026-07-14T12:45:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-11",
             "end": null
@@ -33930,13 +33930,13 @@
           },
           "Status": "Payed",
           "Name": "Doritos",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "37be6c72-cc72-81fb-ac33-f49d2ee157a2",
           "_url": "https://app.notion.com/p/Almuerzo-37be6c72cc7281fbac33f49d2ee157a2",
           "_created": "2026-06-10T17:26:00.000Z",
-          "_edited": "2026-07-14T12:45:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-10",
             "end": null
@@ -33948,13 +33948,13 @@
           },
           "Status": "Payed",
           "Name": "Almuerzo",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "37be6c72-cc72-81a4-a956-fcfe6d98a217",
           "_url": "https://app.notion.com/p/Papas-Inkachips-37be6c72cc7281a4a956fcfe6d98a217",
           "_created": "2026-06-10T13:55:00.000Z",
-          "_edited": "2026-07-14T12:45:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-10",
             "end": null
@@ -33966,7 +33966,7 @@
           },
           "Status": "Payed",
           "Name": "Papas Inkachips",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "37ae6c72-cc72-803e-bbe8-e72d199aa71c",
@@ -34008,7 +34008,7 @@
           "_id": "37ae6c72-cc72-81db-9c57-f911401a7da4",
           "_url": "https://app.notion.com/p/Almuerzo-37ae6c72cc7281db9c57f911401a7da4",
           "_created": "2026-06-09T18:01:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-09",
             "end": null
@@ -34020,13 +34020,13 @@
           },
           "Status": "Payed",
           "Name": "Almuerzo",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "379e6c72-cc72-814e-a2b3-e449ed1c370f",
           "_url": "https://app.notion.com/p/chocolate-hna-monica-379e6c72cc72814ea2b3e449ed1c370f",
           "_created": "2026-06-08T14:36:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-08",
             "end": null
@@ -34038,13 +34038,13 @@
           },
           "Status": "Payed",
           "Name": "chocolate hna monica",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "378e6c72-cc72-81f9-a99d-eb8394a33c56",
           "_url": "https://app.notion.com/p/Pardo-s-Chicken-378e6c72cc7281f9a99deb8394a33c56",
           "_created": "2026-06-07T15:43:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-07",
             "end": null
@@ -34056,7 +34056,7 @@
           },
           "Status": "Payed",
           "Name": "Pardo's Chicken",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "377e6c72-cc72-8087-b358-dd1688b1031f",
@@ -34098,7 +34098,7 @@
           "_id": "375e6c72-cc72-8009-a9cb-c8f5e323ba75",
           "_url": "https://app.notion.com/p/chocolate-helado-375e6c72cc728009a9cbc8f5e323ba75",
           "_created": "2026-06-04T23:57:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-04",
             "end": null
@@ -34110,7 +34110,7 @@
           },
           "Status": "Payed",
           "Name": "chocolate helado",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "374e6c72-cc72-8108-8e24-ecf83605251f",
@@ -34134,7 +34134,7 @@
           "_id": "373e6c72-cc72-81e3-9327-f5a168ec8072",
           "_url": "https://app.notion.com/p/Almuerzo-cafeter-a-trabajo-373e6c72cc7281e39327f5a168ec8072",
           "_created": "2026-06-02T19:10:00.000Z",
-          "_edited": "2026-06-09T19:35:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-02",
             "end": null
@@ -34146,13 +34146,13 @@
           },
           "Status": "Payed",
           "Name": "Almuerzo cafetería trabajo",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "373e6c72-cc72-8096-9e7a-c44a16e5fc87",
           "_url": "https://app.notion.com/p/galleta-373e6c72cc7280969e7ac44a16e5fc87",
           "_created": "2026-06-02T13:19:00.000Z",
-          "_edited": "2026-06-09T19:35:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-06-02",
             "end": null
@@ -34164,13 +34164,13 @@
           },
           "Status": "Payed",
           "Name": "galleta",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "372e6c72-cc72-801e-bf83-cd36b8338ea2",
           "_url": "https://app.notion.com/p/Pollito-don-tito-372e6c72cc72801ebf83cd36b8338ea2",
           "_created": "2026-06-01T18:02:00.000Z",
-          "_edited": "2026-06-09T19:11:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-06-01",
             "end": null
@@ -34182,13 +34182,13 @@
           },
           "Status": "Payed",
           "Name": "Pollito don tito",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "371e6c72-cc72-8042-9367-d4258db4fc29",
           "_url": "https://app.notion.com/p/dota-371e6c72cc7280429367d4258db4fc29",
           "_created": "2026-05-31T00:30:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-05-30",
             "end": null
@@ -34200,13 +34200,13 @@
           },
           "Status": "Payed",
           "Name": "dota",
-          "Category": null
+          "Category": "Fun"
         },
         {
           "_id": "36ce6c72-cc72-80db-b9ab-db69535d7725",
           "_url": "https://app.notion.com/p/kit-kat-36ce6c72cc7280dbb9abdb69535d7725",
           "_created": "2026-05-26T13:36:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-26",
             "end": null
@@ -34218,13 +34218,13 @@
           },
           "Status": "Payed",
           "Name": "kit kat",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "36ae6c72-cc72-8073-8870-f7fd5511051e",
           "_url": "https://app.notion.com/p/Bembos-rico-36ae6c72cc7280738870f7fd5511051e",
           "_created": "2026-05-24T19:11:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-05-24",
             "end": null
@@ -34236,7 +34236,7 @@
           },
           "Status": "Payed",
           "Name": "Bembos rico",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "369e6c72-cc72-8082-8b5c-f7aa44da6b5c",
@@ -34296,7 +34296,7 @@
           "_id": "366e6c72-cc72-8018-95cb-e630014d22a4",
           "_url": "https://app.notion.com/p/Leche-asasa-366e6c72cc72801895cbe630014d22a4",
           "_created": "2026-05-20T18:43:00.000Z",
-          "_edited": "2026-06-09T19:09:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-20",
             "end": null
@@ -34308,7 +34308,7 @@
           },
           "Status": "Payed",
           "Name": "Leche asasa",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "365e6c72-cc72-80fe-a3fc-e69d6c33b27f",
@@ -34332,7 +34332,7 @@
           "_id": "365e6c72-cc72-80cb-883c-d6d84b2ade52",
           "_url": "https://app.notion.com/p/heladito-365e6c72cc7280cb883cd6d84b2ade52",
           "_created": "2026-05-19T20:16:00.000Z",
-          "_edited": "2026-06-09T19:08:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-19",
             "end": null
@@ -34344,13 +34344,13 @@
           },
           "Status": "Payed",
           "Name": "heladito",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "362e6c72-cc72-8052-bc9f-d9eb14cfd08d",
           "_url": "https://app.notion.com/p/frutos-secos-y-yogurt-362e6c72cc728052bc9fd9eb14cfd08d",
           "_created": "2026-05-16T01:05:00.000Z",
-          "_edited": "2026-06-09T19:08:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-15",
             "end": null
@@ -34362,13 +34362,13 @@
           },
           "Status": "Payed",
           "Name": "frutos secos y yogurt",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "35fe6c72-cc72-801c-80d4-ea64c06157b6",
           "_url": "https://app.notion.com/p/sandia-35fe6c72cc72801c80d4ea64c06157b6",
           "_created": "2026-05-13T15:45:00.000Z",
-          "_edited": "2026-06-09T19:07:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-13",
             "end": null
@@ -34380,13 +34380,13 @@
           },
           "Status": "Payed",
           "Name": "sandia",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "35fe6c72-cc72-8069-b0d3-dbddd4a64ce9",
           "_url": "https://app.notion.com/p/cena-cumple-de-mi-papa-35fe6c72cc728069b0d3dbddd4a64ce9",
           "_created": "2026-05-13T01:30:00.000Z",
-          "_edited": "2026-06-09T19:07:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-05-12",
             "end": null
@@ -34398,7 +34398,7 @@
           },
           "Status": "Payed",
           "Name": "cena cumple de mi papa",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "35de6c72-cc72-800e-b824-e1ab00407b6b",
@@ -34440,7 +34440,7 @@
           "_id": "35be6c72-cc72-8063-b04d-ecf1742b56d4",
           "_url": "https://app.notion.com/p/Postresillos-35be6c72cc728063b04decf1742b56d4",
           "_created": "2026-05-09T23:14:00.000Z",
-          "_edited": "2026-06-09T19:07:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-09",
             "end": null
@@ -34452,13 +34452,13 @@
           },
           "Status": "Payed",
           "Name": "Postresillos",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "35ae6c72-cc72-8015-bcc5-ff297f67f543",
           "_url": "https://app.notion.com/p/chifa-35ae6c72cc728015bcc5ff297f67f543",
           "_created": "2026-05-08T18:37:00.000Z",
-          "_edited": "2026-06-09T19:06:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-05-08",
             "end": null
@@ -34470,13 +34470,13 @@
           },
           "Status": "Payed",
           "Name": "chifa",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "358e6c72-cc72-80eb-b4b4-fe6923fbe7fd",
           "_url": "https://app.notion.com/p/Bembos-358e6c72cc7280ebb4b4fe6923fbe7fd",
           "_created": "2026-05-06T17:53:00.000Z",
-          "_edited": "2026-06-09T19:06:00.000Z",
+          "_edited": "2026-11-28T23:55:00.000Z",
           "Date Created": {
             "start": "2026-05-06",
             "end": null
@@ -34488,7 +34488,7 @@
           },
           "Status": "Payed",
           "Name": "Bembos",
-          "Category": null
+          "Category": "Eating out"
         },
         {
           "_id": "358e6c72-cc72-8080-8f9c-c443d8463b78",
@@ -34512,7 +34512,7 @@
           "_id": "358e6c72-cc72-8003-ad31-c98cd11b5802",
           "_url": "https://app.notion.com/p/Guitar-Pedals-otra-parte-358e6c72cc728003ad31c98cd11b5802",
           "_created": "2026-05-06T00:28:00.000Z",
-          "_edited": "2026-05-06T00:28:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-05-05",
             "end": null
@@ -34524,13 +34524,13 @@
           },
           "Status": "Payed",
           "Name": "Guitar + Pedals otra parte",
-          "Category": null
+          "Category": "Music"
         },
         {
           "_id": "356e6c72-cc72-805e-9897-cff1a6de4b45",
           "_url": "https://app.notion.com/p/Cucarachon-356e6c72cc72805e9897cff1a6de4b45",
           "_created": "2026-05-04T18:57:00.000Z",
-          "_edited": "2026-05-06T00:52:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-05-04",
             "end": null
@@ -34542,13 +34542,13 @@
           },
           "Status": "Payed",
           "Name": "Cucarachon",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "356e6c72-cc72-805c-9c81-f089b0888458",
           "_url": "https://app.notion.com/p/dota-356e6c72cc72805c9c81f089b0888458",
           "_created": "2026-05-04T00:43:00.000Z",
-          "_edited": "2026-05-06T00:37:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-05-03",
             "end": null
@@ -34560,13 +34560,13 @@
           },
           "Status": "Payed",
           "Name": "dota+",
-          "Category": null
+          "Category": "Fun"
         },
         {
           "_id": "355e6c72-cc72-80f6-a82f-c4cacf815a53",
           "_url": "https://app.notion.com/p/taxi-de-vuelta-del-templo-uber-355e6c72cc7280f6a82fc4cacf815a53",
           "_created": "2026-05-03T03:01:00.000Z",
-          "_edited": "2026-05-06T00:35:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-05-02",
             "end": null
@@ -34578,13 +34578,13 @@
           },
           "Status": "Payed",
           "Name": "taxi de vuelta del templo uber",
-          "Category": null
+          "Category": "Transport"
         },
         {
           "_id": "355e6c72-cc72-8014-b0d6-c2e6aee4e3fa",
           "_url": "https://app.notion.com/p/taxi-de-ida-al-templo-uber-355e6c72cc728014b0d6c2e6aee4e3fa",
           "_created": "2026-05-03T03:00:00.000Z",
-          "_edited": "2026-05-06T00:35:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-05-02",
             "end": null
@@ -34596,7 +34596,7 @@
           },
           "Status": "Payed",
           "Name": "taxi de ida al templo uber",
-          "Category": null
+          "Category": "Transport"
         },
         {
           "_id": "353e6c72-cc72-80a8-8066-f0c9bbd18d1a",
@@ -34620,7 +34620,7 @@
           "_id": "352e6c72-cc72-8076-b09d-de162b3264c1",
           "_url": "https://app.notion.com/p/Llavero-pereira-352e6c72cc728076b09dde162b3264c1",
           "_created": "2026-04-30T18:05:00.000Z",
-          "_edited": "2026-05-06T00:34:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-04-30",
             "end": null
@@ -34632,13 +34632,13 @@
           },
           "Status": "Payed",
           "Name": "Llavero pereira",
-          "Category": null
+          "Category": "Fun"
         },
         {
           "_id": "352e6c72-cc72-800b-81d4-edc984f3e340",
           "_url": "https://app.notion.com/p/Cuadernito-colombia-352e6c72cc72800b81d4edc984f3e340",
           "_created": "2026-04-30T18:04:00.000Z",
-          "_edited": "2026-05-06T00:37:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-04-30",
             "end": null
@@ -34650,7 +34650,7 @@
           },
           "Status": "Payed",
           "Name": "Cuadernito colombia",
-          "Category": null
+          "Category": "Fun"
         },
         {
           "_id": "352e6c72-cc72-8077-9aab-d81c5534e858",
@@ -34710,7 +34710,7 @@
           "_id": "350e6c72-cc72-800a-87af-e8b319c82dec",
           "_url": "https://app.notion.com/p/almuerzos-350e6c72cc72800a87afe8b319c82dec",
           "_created": "2026-04-28T05:19:00.000Z",
-          "_edited": "2026-05-06T00:52:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-04-23",
             "end": null
@@ -34722,13 +34722,13 @@
           },
           "Status": "Payed",
           "Name": "almuerzos",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "350e6c72-cc72-80f4-a176-ee07aff8b352",
           "_url": "https://app.notion.com/p/Comida-para-ser-feli-350e6c72cc7280f4a176ee07aff8b352",
           "_created": "2026-04-28T05:18:00.000Z",
-          "_edited": "2026-05-06T00:51:00.000Z",
+          "_edited": "2026-11-28T23:54:00.000Z",
           "Date Created": {
             "start": "2026-04-24",
             "end": null
@@ -34740,7 +34740,7 @@
           },
           "Status": "Payed",
           "Name": "Comida para ser feli",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "350e6c72-cc72-8027-809b-f9c1d7cc3405",
@@ -34764,7 +34764,7 @@
           "_id": "350e6c72-cc72-80a1-afab-dab1eb5aba7d",
           "_url": "https://app.notion.com/p/Gastos-Colombia-350e6c72cc7280a1afabdab1eb5aba7d",
           "_created": "2026-04-28T05:18:00.000Z",
-          "_edited": "2026-05-06T00:51:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-03-16",
             "end": null
@@ -34776,13 +34776,13 @@
           },
           "Status": "Payed",
           "Name": "Gastos Colombia",
-          "Category": null
+          "Category": "Fun"
         },
         {
           "_id": "350e6c72-cc72-80e7-8d17-fd0928670384",
           "_url": "https://app.notion.com/p/Guitar-Pedals-350e6c72cc7280e78d17fd0928670384",
           "_created": "2026-04-28T05:16:00.000Z",
-          "_edited": "2026-05-08T22:04:00.000Z",
+          "_edited": "2026-11-28T23:56:00.000Z",
           "Date Created": {
             "start": "2026-03-16",
             "end": null
@@ -34794,7 +34794,7 @@
           },
           "Status": "Payed",
           "Name": "Guitar + Pedals",
-          "Category": null
+          "Category": "Music"
         }
       ]
     },
