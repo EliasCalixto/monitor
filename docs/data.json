@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:00:14.548420+00:00",
+  "generated_at": "2026-11-29T12:57:54.063345+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -7,14 +7,12 @@
       "title": "Resumen",
       "schema": {
         "Tot. Expenses": "rollup",
-        "Total Papa": "formula",
         "Tot. Savings": "rollup",
         "Expenses": "relation",
         "ExpensesSavings": "relation",
         "Incomes": "relation",
         "Cash": "formula",
         "Tot. Income": "rollup",
-        "Cash Total": "formula",
         "Name": "title"
       },
       "rows": [
@@ -24,8 +22,7 @@
           "_created": "2026-04-29T15:34:00.000Z",
           "_edited": "2026-04-29T18:40:00.000Z",
           "SumGastosPapa": null,
-          "Tot. Expenses": 367311.7200000009,
-          "Total Papa": 0,
+          "Tot. Expenses": 367476.3200000009,
           "Tot. Savings": 10000,
           "SumIngresosPapa": null,
           "Expenses": [
@@ -110,10 +107,9 @@
             "350e6c72-cc72-81f3-bc80-fcafc914a44d"
           ],
           "Total Ingresos Papa": [],
-          "Cash": 489.4199999997,
+          "Cash": 324.8199999997,
           "Tot. Income": 367801.1400000006,
           "Total Gastos Papa": [],
-          "Cash Total": 489.4199999997,
           "Name": "Resumen"
         }
       ]
@@ -2047,6 +2043,74 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "427e6c72-cc72-81a4-8efa-e51cd7190b86",
+          "_url": "https://app.notion.com/p/Servicios-de-la-Casa-427e6c72cc7281a48efae51cd7190b86",
+          "_created": "2026-11-29T05:40:00.000Z",
+          "_edited": "2026-11-29T05:40:00.000Z",
+          "Category": "Fixed",
+          "Date Created": {
+            "start": "2026-11-29",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 69,
+          "Name": "Servicios de la Casa"
+        },
+        {
+          "_id": "427e6c72-cc72-81be-8b8c-f169d3924114",
+          "_url": "https://app.notion.com/p/pasajes-427e6c72cc7281be8b8cf169d3924114",
+          "_created": "2026-11-29T05:40:00.000Z",
+          "_edited": "2026-11-29T05:40:00.000Z",
+          "Category": "Transport",
+          "Date Created": {
+            "start": "2026-11-29",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 32,
+          "Name": "pasajes"
+        },
+        {
+          "_id": "427e6c72-cc72-811b-8c89-f15d23346776",
+          "_url": "https://app.notion.com/p/pasajes-probable-427e6c72cc72811b8c89f15d23346776",
+          "_created": "2026-11-29T05:39:00.000Z",
+          "_edited": "2026-11-29T05:39:00.000Z",
+          "Category": "Transport",
+          "Date Created": {
+            "start": "2026-11-29",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 13.6,
+          "Name": "pasajes (probable)"
+        },
+        {
+          "_id": "427e6c72-cc72-810b-836a-eff4a3471085",
+          "_url": "https://app.notion.com/p/retiro-427e6c72cc72810b836aeff4a3471085",
+          "_created": "2026-11-29T05:32:00.000Z",
+          "_edited": "2026-11-29T05:32:00.000Z",
+          "Category": "Cashout",
+          "Date Created": {
+            "start": "2026-11-29",
+            "end": null
+          },
+          "ExpensesSavings": [],
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Price": 50,
+          "Name": "retiro"
+        },
         {
           "_id": "426e6c72-cc72-8113-8635-cdda0303d4df",
           "_url": "https://app.notion.com/p/controlador-midi-reclasificado-a-Music-426e6c72cc7281138635cdda0303d4df",
@@ -31188,6 +31252,21 @@
       },
       "rows": [
         {
+          "_id": "427e6c72-cc72-814f-af83-eac2f2542c62",
+          "_url": "https://app.notion.com/p/items-de-dota-427e6c72cc72814faf83eac2f2542c62",
+          "_created": "2026-11-29T07:01:00.000Z",
+          "_edited": "2026-11-29T07:01:00.000Z",
+          "Date Created": {
+            "start": "2026-11-29",
+            "end": null
+          },
+          "Price": 104.98,
+          "Date Payed": null,
+          "Status": "Pending",
+          "Name": "items de dota",
+          "Category": "Fun"
+        },
+        {
           "_id": "425e6c72-cc72-814b-b753-e6d2971b5733",
           "_url": "https://app.notion.com/p/pollito-425e6c72cc72814bb753e6d2971b5733",
           "_created": "2026-11-27T03:18:00.000Z",
@@ -33324,7 +33403,7 @@
           "_id": "39de6c72-cc72-8004-ab26-d13d20fe4ddf",
           "_url": "https://app.notion.com/p/Los-primeros-90-dias-39de6c72cc728004ab26d13d20fe4ddf",
           "_created": "2026-07-14T22:17:00.000Z",
-          "_edited": "2026-07-15T14:29:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-07-14",
             "end": null
@@ -33336,13 +33415,13 @@
           },
           "Status": "Payed",
           "Name": "Los primeros 90 dias",
-          "Category": null
+          "Category": "Studies"
         },
         {
           "_id": "39ce6c72-cc72-806c-958e-ee3a145ae987",
           "_url": "https://app.notion.com/p/cargador-inalambrico-3-en-1-39ce6c72cc72806c958eee3a145ae987",
           "_created": "2026-07-13T14:19:00.000Z",
-          "_edited": "2026-07-15T14:29:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-07-13",
             "end": null
@@ -33354,13 +33433,13 @@
           },
           "Status": "Payed",
           "Name": "cargador inalambrico 3 en 1",
-          "Category": null
+          "Category": "Setup"
         },
         {
           "_id": "39be6c72-cc72-8027-821f-cc77ffe737f7",
           "_url": "https://app.notion.com/p/Vaporizador-39be6c72cc728027821fcc77ffe737f7",
           "_created": "2026-07-12T18:04:00.000Z",
-          "_edited": "2026-07-15T14:28:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-07-12",
             "end": null
@@ -33372,7 +33451,7 @@
           },
           "Status": "Payed",
           "Name": "Vaporizador",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "39ae6c72-cc72-8078-90f1-dfd712e9d534",
@@ -33468,7 +33547,7 @@
           "_id": "393e6c72-cc72-80d2-b9b2-f5ffa09490b4",
           "_url": "https://app.notion.com/p/aoe-para-masato-393e6c72cc7280d2b9b2f5ffa09490b4",
           "_created": "2026-07-04T02:40:00.000Z",
-          "_edited": "2026-07-14T13:53:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-07-03",
             "end": null
@@ -33480,7 +33559,7 @@
           },
           "Status": "Payed",
           "Name": "aoe para masato",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "392e6c72-cc72-809e-a6a1-dd5a095cdd44",
@@ -33594,7 +33673,7 @@
           "_id": "38ce6c72-cc72-800f-a650-f00d3d7599ca",
           "_url": "https://app.notion.com/p/correa-acero-apple-watch-38ce6c72cc72800fa650f00d3d7599ca",
           "_created": "2026-06-27T04:23:00.000Z",
-          "_edited": "2026-07-14T13:56:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-26",
             "end": null
@@ -33606,13 +33685,13 @@
           },
           "Status": "Payed",
           "Name": "correa acero apple watch",
-          "Category": null
+          "Category": "Personal"
         },
         {
           "_id": "38ae6c72-cc72-801b-8241-d7796a6f6471",
           "_url": "https://app.notion.com/p/ULTIMO-PAGO-USIL-38ae6c72cc72801b8241d7796a6f6471",
           "_created": "2026-06-25T21:03:00.000Z",
-          "_edited": "2026-07-14T13:56:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-06-25",
             "end": null
@@ -33624,13 +33703,13 @@
           },
           "Status": "Payed",
           "Name": "ULTIMO PAGO USIL",
-          "Category": null
+          "Category": "Studies"
         },
         {
           "_id": "38ae6c72-cc72-80bb-814a-cc4e130b3799",
           "_url": "https://app.notion.com/p/win-38ae6c72cc7280bb814acc4e130b3799",
           "_created": "2026-06-25T21:03:00.000Z",
-          "_edited": "2026-07-14T13:51:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-25",
             "end": null
@@ -33642,7 +33721,7 @@
           },
           "Status": "Payed",
           "Name": "win",
-          "Category": null
+          "Category": "Fixed"
         },
         {
           "_id": "38ae6c72-cc72-809b-b4e1-c380a9e73bed",
@@ -33738,7 +33817,7 @@
           "_id": "385e6c72-cc72-80ee-a9b8-e07d34024feb",
           "_url": "https://app.notion.com/p/Reloj-orient-385e6c72cc7280eea9b8e07d34024feb",
           "_created": "2026-06-20T02:04:00.000Z",
-          "_edited": "2026-07-15T14:28:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-19",
             "end": null
@@ -33750,13 +33829,13 @@
           },
           "Status": "Payed",
           "Name": "Reloj orient",
-          "Category": null
+          "Category": "Personal"
         },
         {
           "_id": "384e6c72-cc72-80d9-a547-f2822274683e",
           "_url": "https://app.notion.com/p/regalo-para-papa-reloj-384e6c72cc7280d9a547f2822274683e",
           "_created": "2026-06-19T12:21:00.000Z",
-          "_edited": "2026-07-14T13:49:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-19",
             "end": null
@@ -33768,7 +33847,7 @@
           },
           "Status": "Payed",
           "Name": "regalo para papa reloj",
-          "Category": null
+          "Category": "Gifts"
         },
         {
           "_id": "383e6c72-cc72-8023-9745-ec782eed7585",
@@ -33810,7 +33889,7 @@
           "_id": "380e6c72-cc72-8009-944a-deb10767b90d",
           "_url": "https://app.notion.com/p/Sodimac-black-out-2-380e6c72cc728009944adeb10767b90d",
           "_created": "2026-06-15T20:05:00.000Z",
-          "_edited": "2026-07-15T14:28:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-15",
             "end": null
@@ -33822,13 +33901,13 @@
           },
           "Status": "Payed",
           "Name": "Sodimac black out 2",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "37fe6c72-cc72-8018-b873-c134fb5aeece",
           "_url": "https://app.notion.com/p/Foco-inteligente-37fe6c72cc728018b873c134fb5aeece",
           "_created": "2026-06-14T21:28:00.000Z",
-          "_edited": "2026-07-14T12:46:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-14",
             "end": null
@@ -33840,13 +33919,13 @@
           },
           "Status": "Payed",
           "Name": "Foco inteligente",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "37fe6c72-cc72-80d2-bf2f-e0d38e02e783",
           "_url": "https://app.notion.com/p/Sodimac-black-out-1-37fe6c72cc7280d2bf2fe0d38e02e783",
           "_created": "2026-06-14T21:28:00.000Z",
-          "_edited": "2026-07-14T12:46:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-14",
             "end": null
@@ -33858,7 +33937,7 @@
           },
           "Status": "Payed",
           "Name": "Sodimac black out 1",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "37fe6c72-cc72-808c-9922-db68ba1e966f",
@@ -33882,7 +33961,7 @@
           "_id": "37ee6c72-cc72-80c7-b161-d7bb4ed868d8",
           "_url": "https://app.notion.com/p/pistola-de-silicona-37ee6c72cc7280c7b161d7bb4ed868d8",
           "_created": "2026-06-13T17:58:00.000Z",
-          "_edited": "2026-07-14T12:46:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-06-13",
             "end": null
@@ -33894,7 +33973,7 @@
           },
           "Status": "Payed",
           "Name": "pistola de silicona",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "37ce6c72-cc72-812b-9143-ea508fdd61fd",
@@ -33972,7 +34051,7 @@
           "_id": "37ae6c72-cc72-803e-bbe8-e72d199aa71c",
           "_url": "https://app.notion.com/p/Usil-37ae6c72cc72803ebbe8e72d199aa71c",
           "_created": "2026-06-09T18:58:00.000Z",
-          "_edited": "2026-06-09T19:37:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-06-09",
             "end": null
@@ -33984,13 +34063,13 @@
           },
           "Status": "Payed",
           "Name": "Usil",
-          "Category": null
+          "Category": "Studies"
         },
         {
           "_id": "37ae6c72-cc72-80f7-b5df-ffb2c23d8be2",
           "_url": "https://app.notion.com/p/pedal-phaser-37ae6c72cc7280f7b5dfffb2c23d8be2",
           "_created": "2026-06-09T18:52:00.000Z",
-          "_edited": "2026-06-09T19:36:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-06-09",
             "end": null
@@ -34002,7 +34081,7 @@
           },
           "Status": "Payed",
           "Name": "pedal phaser",
-          "Category": null
+          "Category": "Music"
         },
         {
           "_id": "37ae6c72-cc72-81db-9c57-f911401a7da4",
@@ -34062,7 +34141,7 @@
           "_id": "377e6c72-cc72-8087-b358-dd1688b1031f",
           "_url": "https://app.notion.com/p/win-377e6c72cc728087b358dd1688b1031f",
           "_created": "2026-06-06T22:23:00.000Z",
-          "_edited": "2026-06-09T19:11:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-06-01",
             "end": null
@@ -34074,7 +34153,7 @@
           },
           "Status": "Payed",
           "Name": "win",
-          "Category": null
+          "Category": "Fixed"
         },
         {
           "_id": "376e6c72-cc72-8067-abb4-cbc2c2b1f1c3",
@@ -34242,7 +34321,7 @@
           "_id": "369e6c72-cc72-8082-8b5c-f7aa44da6b5c",
           "_url": "https://app.notion.com/p/poker-369e6c72cc7280828b5cf7aa44da6b5c",
           "_created": "2026-05-23T16:24:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-05-23",
             "end": null
@@ -34254,13 +34333,13 @@
           },
           "Status": "Payed",
           "Name": "poker",
-          "Category": null
+          "Category": "Losses"
         },
         {
           "_id": "367e6c72-cc72-8037-b5e5-fd8e59ada8eb",
           "_url": "https://app.notion.com/p/case-aotrnillador-367e6c72cc728037b5e5fd8e59ada8eb",
           "_created": "2026-05-21T15:11:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-05-21",
             "end": null
@@ -34272,13 +34351,13 @@
           },
           "Status": "Payed",
           "Name": "case + aotrnillador",
-          "Category": null
+          "Category": "Setup"
         },
         {
           "_id": "367e6c72-cc72-80a9-9542-df5c406bfa6a",
           "_url": "https://app.notion.com/p/aspiradora-367e6c72cc7280a99542df5c406bfa6a",
           "_created": "2026-05-21T15:09:00.000Z",
-          "_edited": "2026-06-09T19:10:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-05-21",
             "end": null
@@ -34290,7 +34369,7 @@
           },
           "Status": "Payed",
           "Name": "aspiradora",
-          "Category": null
+          "Category": "Home"
         },
         {
           "_id": "366e6c72-cc72-8018-95cb-e630014d22a4",
@@ -34314,7 +34393,7 @@
           "_id": "365e6c72-cc72-80fe-a3fc-e69d6c33b27f",
           "_url": "https://app.notion.com/p/Usil-365e6c72cc7280fea3fce69d6c33b27f",
           "_created": "2026-05-19T22:18:00.000Z",
-          "_edited": "2026-06-09T19:09:00.000Z",
+          "_edited": "2026-11-29T05:28:00.000Z",
           "Date Created": {
             "start": "2026-05-19",
             "end": null
@@ -34326,7 +34405,7 @@
           },
           "Status": "Payed",
           "Name": "Usil",
-          "Category": null
+          "Category": "Studies"
         },
         {
           "_id": "365e6c72-cc72-80cb-883c-d6d84b2ade52",
@@ -34422,7 +34501,7 @@
           "_id": "35ce6c72-cc72-80a8-bff2-d989e1e6af9f",
           "_url": "https://app.notion.com/p/Gastos-dias-de-la-madre-35ce6c72cc7280a8bff2d989e1e6af9f",
           "_created": "2026-05-10T20:49:00.000Z",
-          "_edited": "2026-06-09T19:07:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-05-10",
             "end": null
@@ -34434,7 +34513,7 @@
           },
           "Status": "Payed",
           "Name": "Gastos dias de la madre",
-          "Category": null
+          "Category": "Gifts"
         },
         {
           "_id": "35be6c72-cc72-8063-b04d-ecf1742b56d4",
@@ -34494,7 +34573,7 @@
           "_id": "358e6c72-cc72-8080-8f9c-c443d8463b78",
           "_url": "https://app.notion.com/p/adelanto-de-efectivo-Mastercard-358e6c72cc7280808f9cc443d8463b78",
           "_created": "2026-05-06T00:46:00.000Z",
-          "_edited": "2026-05-14T23:35:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-05-05",
             "end": null
@@ -34506,7 +34585,7 @@
           },
           "Status": "Payed",
           "Name": "adelanto de efectivo Mastercard",
-          "Category": null
+          "Category": "Cashout"
         },
         {
           "_id": "358e6c72-cc72-8003-ad31-c98cd11b5802",
@@ -34602,7 +34681,7 @@
           "_id": "353e6c72-cc72-80a8-8066-f0c9bbd18d1a",
           "_url": "https://app.notion.com/p/Martin-353e6c72cc7280a88066f0c9bbd18d1a",
           "_created": "2026-05-01T15:23:00.000Z",
-          "_edited": "2026-05-02T03:21:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-05-01",
             "end": null
@@ -34614,7 +34693,7 @@
           },
           "Status": "Payed",
           "Name": "Martin",
-          "Category": null
+          "Category": "Giving"
         },
         {
           "_id": "352e6c72-cc72-8076-b09d-de162b3264c1",
@@ -34656,7 +34735,7 @@
           "_id": "352e6c72-cc72-8077-9aab-d81c5534e858",
           "_url": "https://app.notion.com/p/Mis-gatos-golosinas-colom-352e6c72cc7280779aabd81c5534e858",
           "_created": "2026-04-30T15:52:00.000Z",
-          "_edited": "2026-05-06T00:34:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-04-30",
             "end": null
@@ -34668,13 +34747,13 @@
           },
           "Status": "Payed",
           "Name": "Mis gatos golosinas colom",
-          "Category": null
+          "Category": "Food"
         },
         {
           "_id": "352e6c72-cc72-80ab-b8e2-e86bb7b2f3cc",
           "_url": "https://app.notion.com/p/Franco-352e6c72cc7280abb8e2e86bb7b2f3cc",
           "_created": "2026-04-30T15:52:00.000Z",
-          "_edited": "2026-05-04T18:59:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-04-30",
             "end": null
@@ -34686,13 +34765,13 @@
           },
           "Status": "Payed",
           "Name": "Franco",
-          "Category": null
+          "Category": "Giving"
         },
         {
           "_id": "352e6c72-cc72-802c-9881-db6a09837c34",
           "_url": "https://app.notion.com/p/Davigo-352e6c72cc72802c9881db6a09837c34",
           "_created": "2026-04-30T15:52:00.000Z",
-          "_edited": "2026-05-04T02:16:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-04-30",
             "end": null
@@ -34704,7 +34783,7 @@
           },
           "Status": "Payed",
           "Name": "Davigo",
-          "Category": null
+          "Category": "Giving"
         },
         {
           "_id": "350e6c72-cc72-800a-87af-e8b319c82dec",
@@ -34746,7 +34825,7 @@
           "_id": "350e6c72-cc72-8027-809b-f9c1d7cc3405",
           "_url": "https://app.notion.com/p/Dolarcity-350e6c72cc728027809bf9c1d7cc3405",
           "_created": "2026-04-28T05:18:00.000Z",
-          "_edited": "2026-05-06T00:51:00.000Z",
+          "_edited": "2026-11-29T05:29:00.000Z",
           "Date Created": {
             "start": "2026-04-24",
             "end": null
@@ -34758,7 +34837,7 @@
           },
           "Status": "Payed",
           "Name": "Dolarcity",
-          "Category": null
+          "Category": "Cashout"
         },
         {
           "_id": "350e6c72-cc72-80a1-afab-dab1eb5aba7d",
