@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:15:43.783684+00:00",
+  "generated_at": "2026-12-01T02:43:49.844874+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -12,6 +12,21 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "428e6c72-cc72-8004-81f7-d6b99506843d",
+          "_url": "https://app.notion.com/p/Finde-TP-428e6c72cc72800481f7d6b99506843d",
+          "_created": "2026-11-30T14:40:00.000Z",
+          "_edited": "2026-11-30T14:40:00.000Z",
+          "Date Received": {
+            "start": "2026-11-30",
+            "end": null
+          },
+          "Income": 1868.41,
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Name": "Finde TP"
+        },
         {
           "_id": "423e6c72-cc72-8053-8977-f15eb1644fb6",
           "_url": "https://app.notion.com/p/Grati-y-fin-de-mes-de-Area-423e6c72cc7280538977f15eb1644fb6",
@@ -2010,7 +2025,52 @@
         "Money": "number",
         "Name": "title"
       },
-      "rows": []
+      "rows": [
+        {
+          "_id": "429e6c72-cc72-805a-baf0-ede39fd9b4fa",
+          "_url": "https://app.notion.com/p/429e6c72cc72805abaf0ede39fd9b4fa",
+          "_created": "2026-12-01T01:29:00.000Z",
+          "_edited": "2026-12-01T01:29:00.000Z",
+          "Date": null,
+          "Money": null,
+          "Name": ""
+        }
+      ]
+    },
+    {
+      "id": "3ffe6c72-cc72-8015-80d2-da3a0ec7c24e",
+      "title": "Day - 3550",
+      "schema": {
+        "Date": "date",
+        "Money": "number",
+        "Name": "title"
+      },
+      "rows": [
+        {
+          "_id": "429e6c72-cc72-8046-aa61-c5cef65f83a5",
+          "_url": "https://app.notion.com/p/pago-de-fin-de-noviembre-429e6c72cc728046aa61c5cef65f83a5",
+          "_created": "2026-12-01T01:28:00.000Z",
+          "_edited": "2026-12-01T01:29:00.000Z",
+          "Date": {
+            "start": "2026-11-30",
+            "end": null
+          },
+          "Money": 244,
+          "Name": "pago de fin de noviembre"
+        },
+        {
+          "_id": "417e6c72-cc72-8087-88c1-d0ce4e5add1e",
+          "_url": "https://app.notion.com/p/Le-debia-200-417e6c72cc72808788c1d0ce4e5add1e",
+          "_created": "2026-11-13T14:31:00.000Z",
+          "_edited": "2026-12-01T01:28:00.000Z",
+          "Date": {
+            "start": "2026-11-13",
+            "end": null
+          },
+          "Money": 200,
+          "Name": "Le debia 200"
+        }
+      ]
     },
     {
       "id": "3c1e6c72-cc72-80b7-9c32-ca2c169358dd",
@@ -2025,8 +2085,11 @@
           "_id": "418e6c72-cc72-809c-89ee-e84d99d15901",
           "_url": "https://app.notion.com/p/Nov-418e6c72cc72809c89eee84d99d15901",
           "_created": "2026-11-14T02:27:00.000Z",
-          "_edited": "2026-11-14T02:27:00.000Z",
-          "Date": null,
+          "_edited": "2026-12-01T01:29:00.000Z",
+          "Date": {
+            "start": "2026-11-13",
+            "end": null
+          },
           "Money": 400,
           "Name": "Nov"
         },
@@ -2053,26 +2116,6 @@
           },
           "Money": 200,
           "Name": "pago septiembre"
-        }
-      ]
-    },
-    {
-      "id": "3ffe6c72-cc72-8015-80d2-da3a0ec7c24e",
-      "title": "Day - 3550",
-      "schema": {
-        "Date": "date",
-        "Money": "number",
-        "Name": "title"
-      },
-      "rows": [
-        {
-          "_id": "417e6c72-cc72-8087-88c1-d0ce4e5add1e",
-          "_url": "https://app.notion.com/p/Le-debia-200-417e6c72cc72808788c1d0ce4e5add1e",
-          "_created": "2026-11-13T14:31:00.000Z",
-          "_edited": "2026-11-13T14:31:00.000Z",
-          "Date": null,
-          "Money": 200,
-          "Name": "Le debia 200"
         }
       ]
     }
