@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:54:47.708053+00:00",
+  "generated_at": "2026-12-02T15:49:09.344526+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -2090,6 +2090,18 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "42ae6c72-cc72-806f-aed5-e503ccea0e19",
+          "_url": "https://app.notion.com/p/Fin-de-nov-42ae6c72cc72806faed5e503ccea0e19",
+          "_created": "2026-12-02T01:20:00.000Z",
+          "_edited": "2026-12-02T01:20:00.000Z",
+          "Date": {
+            "start": "2026-12-01",
+            "end": null
+          },
+          "Money": 380,
+          "Name": "Fin de nov"
+        },
         {
           "_id": "418e6c72-cc72-809c-89ee-e84d99d15901",
           "_url": "https://app.notion.com/p/Nov-418e6c72cc72809c89eee84d99d15901",
