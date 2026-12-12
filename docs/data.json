@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:16:35.906264+00:00",
+  "generated_at": "2026-12-12T10:37:13.791848+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -12,6 +12,21 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "433e6c72-cc72-8072-86d8-c1d49cafe38b",
+          "_url": "https://app.notion.com/p/Quincena-ARea-433e6c72cc72807286d8c1d49cafe38b",
+          "_created": "2026-12-11T20:53:00.000Z",
+          "_edited": "2026-12-11T20:54:00.000Z",
+          "Date Received": {
+            "start": "2026-12-11",
+            "end": null
+          },
+          "Income": 2060.18,
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Name": "Quincena ARea"
+        },
         {
           "_id": "428e6c72-cc72-8004-81f7-d6b99506843d",
           "_url": "https://app.notion.com/p/Finde-TP-428e6c72cc72800481f7d6b99506843d",
