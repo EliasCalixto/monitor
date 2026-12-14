@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:15:21.863218+00:00",
+  "generated_at": "2026-12-14T06:33:15.698977+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -1959,15 +1959,6 @@
       },
       "rows": [
         {
-          "_id": "429e6c72-cc72-805f-9028-c9eed25be463",
-          "_url": "https://app.notion.com/p/Gym-429e6c72cc72805f9028c9eed25be463",
-          "_created": "2026-12-01T04:12:00.000Z",
-          "_edited": "2026-12-01T04:12:00.000Z",
-          "Type": "Manual",
-          "Price": 100,
-          "Name": "Gym"
-        },
-        {
           "_id": "419e6c72-cc72-815b-b549-eec23657051f",
           "_url": "https://app.notion.com/p/Servicios-de-la-Casa-419e6c72cc72815bb549eec23657051f",
           "_created": "2026-11-15T21:03:00.000Z",
@@ -1980,9 +1971,9 @@
           "_id": "414e6c72-cc72-8094-9e0e-c0e55f9dce48",
           "_url": "https://app.notion.com/p/Netflix-414e6c72cc7280949e0ec0e55f9dce48",
           "_created": "2026-11-10T05:18:00.000Z",
-          "_edited": "2026-11-10T05:18:00.000Z",
+          "_edited": "2026-12-13T20:22:00.000Z",
           "Type": "Manual",
-          "Price": 14,
+          "Price": 20,
           "Name": "Netflix"
         },
         {
