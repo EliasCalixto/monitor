@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:37:56.018238+00:00",
+  "generated_at": "2026-12-15T22:05:37.466644+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -12,6 +12,21 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "437e6c72-cc72-806c-9c03-e0d6e622b387",
+          "_url": "https://app.notion.com/p/quincena-tp-grati-437e6c72cc72806c9c03e0d6e622b387",
+          "_created": "2026-12-15T14:29:00.000Z",
+          "_edited": "2026-12-15T14:30:00.000Z",
+          "Date Received": {
+            "start": "2026-12-15",
+            "end": null
+          },
+          "Income": 3985.31,
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Name": "quincena tp + grati"
+        },
         {
           "_id": "433e6c72-cc72-8072-86d8-c1d49cafe38b",
           "_url": "https://app.notion.com/p/Quincena-Area-433e6c72cc72807286d8c1d49cafe38b",
@@ -1958,6 +1973,15 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "437e6c72-cc72-80d8-9302-f30bdb21d8e5",
+          "_url": "https://app.notion.com/p/Gym-437e6c72cc7280d89302f30bdb21d8e5",
+          "_created": "2026-12-15T14:37:00.000Z",
+          "_edited": "2026-12-15T14:37:00.000Z",
+          "Type": "Manual",
+          "Price": 100,
+          "Name": "Gym"
+        },
         {
           "_id": "419e6c72-cc72-815b-b549-eec23657051f",
           "_url": "https://app.notion.com/p/Servicios-de-la-Casa-419e6c72cc72815bb549eec23657051f",
