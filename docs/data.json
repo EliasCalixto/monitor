@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:59:40.358823+00:00",
+  "generated_at": "2026-12-23T20:26:54.286367+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -12,6 +12,21 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "43fe6c72-cc72-8064-b02b-c968c5af0e3d",
+          "_url": "https://app.notion.com/p/Fin-de-area-43fe6c72cc728064b02bc968c5af0e3d",
+          "_created": "2026-12-23T20:03:00.000Z",
+          "_edited": "2026-12-23T20:04:00.000Z",
+          "Date Received": {
+            "start": "2026-12-23",
+            "end": null
+          },
+          "Income": 1952.39,
+          "Resumen": [
+            "351e6c72-cc72-801e-9a2f-e8105330a3da"
+          ],
+          "Name": "Fin de area"
+        },
         {
           "_id": "437e6c72-cc72-806c-9c03-e0d6e622b387",
           "_url": "https://app.notion.com/p/quincena-tp-grati-437e6c72cc72806c9c03e0d6e622b387",
