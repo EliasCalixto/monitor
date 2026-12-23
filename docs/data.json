@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:24:23.037910+00:00",
+  "generated_at": "2026-12-23T14:59:40.358823+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -1973,15 +1973,6 @@
         "Name": "title"
       },
       "rows": [
-        {
-          "_id": "437e6c72-cc72-80d8-9302-f30bdb21d8e5",
-          "_url": "https://app.notion.com/p/Gym-437e6c72cc7280d89302f30bdb21d8e5",
-          "_created": "2026-12-15T14:37:00.000Z",
-          "_edited": "2026-12-15T14:37:00.000Z",
-          "Type": "Manual",
-          "Price": 100,
-          "Name": "Gym"
-        },
         {
           "_id": "419e6c72-cc72-815b-b549-eec23657051f",
           "_url": "https://app.notion.com/p/Servicios-de-la-Casa-419e6c72cc72815bb549eec23657051f",
