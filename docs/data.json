@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:17:53.918020+00:00",
+  "generated_at": "2026-12-23T07:24:23.037910+00:00",
   "page_id": "350e6c72cc7280f1bb45f461837ce321",
   "databases": [
     {
@@ -2120,6 +2120,18 @@
         "Name": "title"
       },
       "rows": [
+        {
+          "_id": "43fe6c72-cc72-808d-b07c-c664fba698bf",
+          "_url": "https://app.notion.com/p/22-nov-43fe6c72cc72808db07cc664fba698bf",
+          "_created": "2026-12-23T02:15:00.000Z",
+          "_edited": "2026-12-23T02:15:00.000Z",
+          "Date": {
+            "start": "2026-12-22",
+            "end": null
+          },
+          "Money": 300,
+          "Name": "22 nov"
+        },
         {
           "_id": "42ae6c72-cc72-806f-aed5-e503ccea0e19",
           "_url": "https://app.notion.com/p/Fin-de-nov-42ae6c72cc72806faed5e503ccea0e19",
